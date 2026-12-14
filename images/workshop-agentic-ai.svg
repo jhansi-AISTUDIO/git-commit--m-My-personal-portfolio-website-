@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="certTitle certDesc">
+  <title id="certTitle">Agentic AI Workshop Certificate Placeholder</title>
+  <desc id="certDesc">Placeholder frame for the Agentic AI Workshop certificate image.</desc>
+  <defs>
+    <linearGradient id="certBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b0f36" />
+      <stop offset="100%" stop-color="#0b0618" />
+    </linearGradient>
+    <linearGradient id="sealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e9d5ff" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#certBg)" />
+  <rect x="28" y="26" width="584" height="308" rx="14" fill="#130a28" stroke="#c084fc" stroke-opacity="0.4" stroke-dasharray="6 6" />
+  <circle cx="320" cy="126" r="42" fill="url(#sealGrad)" opacity="0.22" stroke="#c084fc" stroke-width="2" />
+  <path d="M306 126l10 10 20-22" stroke="#e9d5ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <text x="320" y="208" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700">
+    Agentic AI Workshop — Certificate Placeholder
+  </text>
+  <text x="320" y="238" text-anchor="middle" fill="#c4b5fd" font-family="Segoe UI, sans-serif" font-size="14">
+    Add your certificate image to images/ and update the img src
+  </text>
+  <rect x="200" y="266" width="240" height="8" rx="4" fill="#a855f7" opacity="0.4" />
+</svg>

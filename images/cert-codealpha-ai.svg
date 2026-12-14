@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="caTitle caDesc">
+  <title id="caTitle">CodeAlpha AI Internship Certificate Placeholder</title>
+  <desc id="caDesc">Placeholder frame for CodeAlpha Artificial Intelligence Internship certificate image.</desc>
+  <defs>
+    <linearGradient id="caBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19103b" />
+      <stop offset="100%" stop-color="#080d24" />
+    </linearGradient>
+    <linearGradient id="caAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#caBg)" />
+  <rect x="28" y="26" width="584" height="308" rx="14" fill="#0d0d29" stroke="#8b5cf6" stroke-opacity="0.42" stroke-dasharray="6 6" />
+  <circle cx="320" cy="124" r="40" fill="url(#caAccent)" opacity="0.22" stroke="#60a5fa" stroke-width="2" />
+  <path d="M306 124l10 10 20-22" stroke="#e9d5ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <text x="320" y="206" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">
+    CodeAlpha AI Internship — Certificate Placeholder
+  </text>
+  <text x="320" y="236" text-anchor="middle" fill="#c4b5fd" font-family="Segoe UI, sans-serif" font-size="14">
+    Add your internship certificate image inside images/
+  </text>
+  <rect x="200" y="264" width="240" height="8" rx="4" fill="url(#caAccent)" opacity="0.45" />
+</svg>

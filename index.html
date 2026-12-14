@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic document metadata and responsive viewport configuration -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Jhansi — AI &amp; ML Enthusiast and Aspiring Software Developer. B.Tech Computer Science student at Kuppam Engineering College."
+  />
+  <title>Jhansi | AI &amp; ML Enthusiast · Portfolio</title>
+
+  <!-- Google Fonts for clean modern typography and monospace technical labels -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient purple & dark-blue gradient orbs in the background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-purple"></div>
+    <div class="ambient-orb orb-blue"></div>
+  </div>
+
+  <!-- =========================================================
+       NAVIGATION BAR
+       Sticky glassmorphic header with smooth-scroll links and mobile menu
+  ========================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Brand / Logo linking back to Home -->
+      <a href="#home" class="brand" aria-label="Jhansi Portfolio Home">
+        <span class="brand-mark" aria-hidden="true">J</span>
+        <span class="brand-text">Jhansi<span class="brand-dot">.</span></span>
+      </a>
+
+      <!-- Mobile Hamburger Toggle Button -->
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Navigation Links covering all 8 requested sections -->
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Me</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#internships" class="nav-link">Internships</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Landmark -->
+  <main>
+    <!-- =========================================================
+         1. HOME SECTION
+    ========================================================== -->
+    <section id="home" class="hero section">
+      <!-- Interactive neural-style constellation canvas rendered via script.js -->
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <!-- Left column: Name, heading, short intro, Resume & Contact buttons -->
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span>B.Tech CSE (AI &amp; ML) · Open to Opportunities</span>
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">
+            <span class="gradient-text">Jhansi</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            AI &amp; ML Enthusiast <span class="text-highlight">| Aspiring Software Developer</span>
+          </h2>
+
+          <p class="hero-description">
+            I am a B.Tech Computer Science student specializing in Artificial Intelligence and
+            Machine Learning. Passionate about Python development, building creative AI-driven
+            applications, and growing as a skilled Software and AI/ML Developer.
+          </p>
+
+          <!-- Primary Hero Action Buttons -->
+          <div class="hero-actions">
+            <a
+              href="assets/Jhansi_Resume.pdf"
+              id="downloadResumeBtn"
+              class="btn btn-primary resume-download-trigger"
+              download="Jhansi_Resume.pdf"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-ghost">
+              <span>View Projects</span>
+            </a>
+          </div>
+
+          <!-- Functional GitHub and LinkedIn Profile Buttons -->
+          <div class="hero-socials">
+            <a
+              href="https://github.com/jhansi-AISTUDIO"
+              class="btn-social"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Jhansi's GitHub profile"
+            >
+              <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/jhansi-gurram-9111923b1/"
+              class="btn-social"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Jhansi's LinkedIn profile"
+            >
+              <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right column: Circular Profile Photo & Academic Profile Summary Card -->
+        <div class="hero-visual reveal" data-delay="150">
+          <div class="profile-card glass-card">
+            <div class="profile-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="card-tag">jhansi_profile.json</span>
+            </div>
+
+            <!-- Circular Profile Photograph with Purple & Dark Blue Gradient Border
+                 Save your uploaded photo inside images/ (e.g., images/profile.jpg)
+                 and update the src attribute below. -->
+            <div class="profile-photo-section">
+              <div class="profile-photo-ring">
+                <img
+                  src="images/profile-placeholder.svg"
+                  alt="Profile photograph of Jhansi"
+                  class="profile-photo"
+                  width="156"
+                  height="156"
+                />
+              </div>
+              <h3 class="profile-name">Jhansi</h3>
+              <p class="profile-role">B.Tech Computer Science (AI &amp; ML)</p>
+            </div>
+
+            <div class="profile-meta-list">
+              <div class="profile-meta-item">
+                <span class="meta-label">College</span>
+                <span class="meta-value">Kuppam Engineering College</span>
+              </div>
+              <div class="profile-meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Andhra Pradesh, India</span>
+              </div>
+              <div class="profile-meta-item">
+                <span class="meta-label">Internship</span>
+                <span class="meta-value status-available">CodeAlpha AI Intern</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle scroll-down indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me section">
+        <span class="scroll-mouse" aria-hidden="true">
+          <span class="scroll-wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         2. ABOUT ME SECTION
+    ========================================================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 · Introduction</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            Who I am, what excites me about AI and Python, and where my career goals are headed.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative glass-card reveal">
+            <h3>Hi, I'm Jhansi!</h3>
+            <p>
+              I am a B.Tech Computer Science and Engineering student (2nd Year) specializing in
+              Artificial Intelligence and Machine Learning at <strong>Kuppam Engineering College</strong>,
+              Andhra Pradesh, India.
+            </p>
+            <p class="about-paragraph">
+              I have a strong interest in <strong>Artificial Intelligence</strong>,
+              <strong>Machine Learning</strong>, and <strong>Python</strong> programming, along with
+              building clean web interfaces using HTML, CSS, and Streamlit. I enjoy turning ideas
+              into practical software and AI applications.
+            </p>
+
+            <div class="career-objective-box">
+              <span class="objective-label">Career Goals</span>
+              <p>
+                My goal is to become a skilled <strong>Software Developer</strong> and
+                <strong>AI/ML Developer</strong>—continuously learning emerging technologies,
+                building impactful real-world projects, and contributing to innovative engineering teams.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-highlights reveal" data-delay="120">
+            <div class="highlight-card glass-card">
+              <div class="highlight-icon" aria-hidden="true">🎓</div>
+              <div>
+                <h4>B.Tech Computer Science</h4>
+                <p>Pursuing B.Tech CSE with specialization in Artificial Intelligence &amp; Machine Learning.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card glass-card">
+              <div class="highlight-icon" aria-hidden="true">🐍</div>
+              <div>
+                <h4>AI, ML &amp; Python Focus</h4>
+                <p>Building interactive AI tools and chatbot applications using Python and Streamlit.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card glass-card">
+              <div class="highlight-icon" aria-hidden="true">🚀</div>
+              <div>
+                <h4>Hands-On Experience</h4>
+                <p>Applied practical AI concepts during the CodeAlpha AI Internship through real projects.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. EDUCATION SECTION
+    ========================================================== -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 · Academic Background</span>
+          <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+          <p class="section-subtitle">
+            Academic qualifications and coursework details. Update bracketed placeholders as needed.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Entry 1: Current B.Tech Degree -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-top">
+                <span class="timeline-badge">Currently Pursuing · 2nd Year</span>
+                <span class="timeline-date placeholder-text">[Start Year] – [Expected Graduation Year]</span>
+              </div>
+              <h3>B.Tech – Computer Science and Engineering</h3>
+              <p class="timeline-specialization">Specialization: Artificial Intelligence and Machine Learning</p>
+              <p class="timeline-org">Kuppam Engineering College · Andhra Pradesh, India</p>
+              <p class="timeline-detail">
+                <strong>Current CGPA / Percentage:</strong> <span class="placeholder-text">[Add CGPA / Percentage]</span>
+              </p>
+              <div class="coursework">
+                <span class="coursework-label">Relevant Focus &amp; Coursework:</span>
+                <div class="chip-group">
+                  <span class="chip">Python Programming</span>
+                  <span class="chip">Artificial Intelligence</span>
+                  <span class="chip">Machine Learning</span>
+                  <span class="chip">DBMS</span>
+                  <span class="chip placeholder-chip">[Add Coursework]</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Timeline Entry 2: Intermediate / Class XII Placeholder -->
+          <article class="timeline-item reveal" data-delay="120">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-top">
+                <span class="timeline-badge">Intermediate / Class XII · Placeholder</span>
+                <span class="timeline-date placeholder-text">[Completion Year]</span>
+              </div>
+              <h3 class="placeholder-text">[Intermediate / Class XII Stream &amp; Board]</h3>
+              <p class="timeline-org placeholder-text">[College / School Name, City]</p>
+              <p class="timeline-detail">
+                <strong>Percentage / Score:</strong> <span class="placeholder-text">[Add Percentage / Score]</span>
+              </p>
+            </div>
+          </article>
+
+          <!-- Timeline Entry 3: Secondary / Class X Placeholder -->
+          <article class="timeline-item reveal" data-delay="180">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-top">
+                <span class="timeline-badge">Secondary School / Class X · Placeholder</span>
+                <span class="timeline-date placeholder-text">[Completion Year]</span>
+              </div>
+              <h3 class="placeholder-text">[Secondary Board — e.g., SSC / CBSE]</h3>
+              <p class="timeline-org placeholder-text">[School Name, City]</p>
+              <p class="timeline-detail">
+                <strong>Percentage / Score:</strong> <span class="placeholder-text">[Add Percentage / Score]</span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. SKILLS SECTION
+    ========================================================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 · Technical Stack</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">
+            Core languages, web tools, and AI/ML technologies I work with.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Programming Languages -->
+          <div class="skill-card glass-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">{ }</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <p class="skill-desc">Core languages for problem-solving, application logic, and AI scripting.</p>
+            <div class="chip-group">
+              <span class="chip">Python</span>
+              <span class="chip">Java</span>
+            </div>
+          </div>
+
+          <!-- Category 2: Web & App Interface -->
+          <div class="skill-card glass-card reveal" data-delay="100">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Web &amp; UI Frameworks</h3>
+            </div>
+            <p class="skill-desc">Building clean web pages and interactive Python-powered web apps.</p>
+            <div class="chip-group">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">Streamlit</span>
+            </div>
+          </div>
+
+          <!-- Category 3: AI & Machine Learning -->
+          <div class="skill-card glass-card reveal" data-delay="180">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">AI</span>
+              <h3>AI &amp; Machine Learning</h3>
+            </div>
+            <p class="skill-desc">Exploring intelligent systems, NLP workflows, and machine learning models.</p>
+            <div class="chip-group">
+              <span class="chip">Artificial Intelligence</span>
+              <span class="chip">Machine Learning</span>
+            </div>
+          </div>
+
+          <!-- Category 4: Tools & Version Control -->
+          <div class="skill-card glass-card reveal" data-delay="260">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">⚙</span>
+              <h3>Tools &amp; Version Control</h3>
+            </div>
+            <p class="skill-desc">Managing repositories, collaborating on code, and publishing projects.</p>
+            <div class="chip-group">
+              <span class="chip">GitHub</span>
+              <span class="chip placeholder-chip">[Add Tool, e.g., VS Code / Git]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. PROJECTS SECTION
+    ========================================================== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 · Portfolio Work</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            AI and software applications built using Python, Streamlit, and modern AI tools.
+          </p>
+        </div>
+
+        <!-- Category Filter Buttons controlled by script.js -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" type="button" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="aiml" type="button" role="tab" aria-selected="false">AI &amp; NLP</button>
+          <button class="filter-btn" data-filter="streamlit" type="button" role="tab" aria-selected="false">Streamlit Apps</button>
+        </div>
+
+        <div class="projects-grid projects-grid-two">
+          <!-- Project 1: AI Language Translator -->
+          <article class="project-card glass-card reveal" data-category="streamlit">
+            <div class="project-media">
+              <img
+                src="images/project-ai-translator.svg"
+                alt="AI Language Translator project screenshot placeholder"
+                class="project-image"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-badge">CodeAlpha AI Internship · Project</span>
+                <span class="project-status status-progress">AI / Translation App</span>
+              </div>
+
+              <h3 class="project-title">AI Language Translator</h3>
+
+              <p class="project-desc">
+                A web-based language translation application built with a Streamlit interface and
+                powered by Python's <code>deep_translator</code> library with Google Translator
+                integration for translating text across languages.
+              </p>
+
+              <div class="project-tech">
+                <span class="tech-label">Technologies Used:</span>
+                <div class="chip-group">
+                  <span class="chip">Python</span>
+                  <span class="chip">Streamlit</span>
+                  <span class="chip">Deep Translator</span>
+                  <span class="chip">Google Translator</span>
+                </div>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/jhansi-AISTUDIO"
+                  class="btn btn-secondary btn-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View AI Language Translator on GitHub"
+                >
+                  <span>GitHub Repository</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <span class="repo-note placeholder-text">[Update with direct repo URL]</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: QueryMate AI – FAQ Chatbot -->
+          <article class="project-card glass-card reveal" data-category="aiml" data-delay="120">
+            <div class="project-media">
+              <img
+                src="images/project-querymate-ai.svg"
+                alt="QueryMate AI FAQ Chatbot project screenshot placeholder"
+                class="project-image"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-badge">CodeAlpha AI Internship · Project</span>
+                <span class="project-status status-progress">AI / Chatbot</span>
+              </div>
+
+              <h3 class="project-title">QueryMate AI – FAQ Chatbot</h3>
+
+              <p class="project-desc">
+                An intelligent FAQ chatbot designed to answer user questions quickly and accurately
+                through conversational interaction.
+                <span class="placeholder-text">[Add specific NLP / matching approach or features implemented.]</span>
+              </p>
+
+              <div class="project-tech">
+                <span class="tech-label">Technologies Used:</span>
+                <div class="chip-group">
+                  <span class="chip">Python</span>
+                  <span class="chip">Artificial Intelligence</span>
+                  <span class="chip placeholder-chip">[Add Library / UI Tool]</span>
+                </div>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/jhansi-AISTUDIO"
+                  class="btn btn-secondary btn-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View QueryMate AI FAQ Chatbot on GitHub"
+                >
+                  <span>GitHub Repository</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <span class="repo-note placeholder-text">[Update with direct repo URL]</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. INTERNSHIPS SECTION
+    ========================================================== -->
+    <section id="internships" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 · Experience</span>
+          <h2 class="section-title">My <span class="gradient-text">Internships</span></h2>
+          <p class="section-subtitle">
+            Practical industry internship experience and completed AI projects.
+          </p>
+        </div>
+
+        <div class="internship-list">
+          <article class="internship-card glass-card reveal">
+            <div class="internship-header">
+              <div>
+                <span class="timeline-badge">Artificial Intelligence Internship</span>
+                <h3>CodeAlpha AI Internship</h3>
+                <p class="internship-org">CodeAlpha · <span class="placeholder-text">[Remote / Mode]</span></p>
+              </div>
+              <span class="timeline-date placeholder-text">[Start Month – End Month, Year]</span>
+            </div>
+
+            <p class="internship-summary">
+              Gained practical exposure to Artificial Intelligence and Python application development
+              by designing and building real-world AI task projects.
+            </p>
+
+            <div class="internship-projects">
+              <h4>Completed Projects:</h4>
+              <ul class="internship-project-list">
+                <li>
+                  <strong>AI Language Translator:</strong> Built a Streamlit web interface integrated
+                  with <code>deep_translator</code> and Google Translator for multilingual text translation.
+                </li>
+                <li>
+                  <strong>QueryMate AI – FAQ Chatbot:</strong> Developed an FAQ chatbot focused on
+                  automated question answering and smooth user interaction.
+                </li>
+              </ul>
+            </div>
+
+            <div class="internship-footer">
+              <a href="#projects" class="btn btn-secondary btn-sm">Explore Project Cards ↓</a>
+              <a href="#achievements" class="btn btn-ghost btn-sm">View Certificate Section →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. ACHIEVEMENTS SECTION (CERTIFICATES & ACHIEVEMENTS)
+    ========================================================== -->
+    <section id="achievements" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 · Credentials &amp; Milestones</span>
+          <h2 class="section-title">Certificates &amp; <span class="gradient-text">Achievements</span></h2>
+          <p class="section-subtitle">
+            Verified workshops, internship certificates, and space for upcoming milestones.
+          </p>
+        </div>
+
+        <div class="cert-grid cert-grid-three">
+          <!-- Card 1: CodeAlpha AI Internship Certificate -->
+          <article class="cert-card glass-card reveal">
+            <div class="cert-media">
+              <img
+                src="images/cert-codealpha-ai.svg"
+                alt="CodeAlpha AI Internship certificate placeholder"
+                class="cert-image"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="cert-meta">
+              <span class="cert-type">Internship Certificate</span>
+              <span class="cert-date placeholder-text">[Month Year]</span>
+            </div>
+
+            <h3>CodeAlpha AI Internship</h3>
+
+            <p class="cert-desc">
+              Certificate for completing the CodeAlpha Artificial Intelligence Internship and
+              building AI projects including AI Language Translator and QueryMate AI – FAQ Chatbot.
+            </p>
+
+            <div class="cert-details-box">
+              <p><strong>Credential Details:</strong> <span class="placeholder-text">[Add Certificate ID &amp; Verification Link]</span></p>
+            </div>
+          </article>
+
+          <!-- Card 2: Agentic AI Workshop -->
+          <article class="cert-card glass-card reveal" data-delay="100">
+            <div class="cert-media">
+              <img
+                src="images/workshop-agentic-ai.svg"
+                alt="Agentic AI Workshop certificate placeholder"
+                class="cert-image"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="cert-meta">
+              <span class="cert-type">Workshop</span>
+              <span class="cert-date placeholder-text">[Month Year]</span>
+            </div>
+
+            <h3>Agentic AI Workshop</h3>
+
+            <p class="cert-desc placeholder-text">
+              [Placeholder: Add a short summary of topics and hands-on sessions covered during the
+              Agentic AI Workshop.]
+            </p>
+
+            <div class="cert-details-box">
+              <p><strong>Completion Details:</strong> <span class="placeholder-text">[Add Organizer &amp; Certificate Link]</span></p>
+            </div>
+          </article>
+
+          <!-- Card 3: Additional Achievement / Certificate Placeholder -->
+          <article class="cert-card glass-card reveal" data-delay="200">
+            <div class="cert-media cert-media-placeholder">
+              <div class="media-placeholder-box">
+                <span>+ Achievement / Certificate</span>
+                <small>Add image in images/ folder</small>
+              </div>
+            </div>
+
+            <div class="cert-meta">
+              <span class="cert-type">Achievement · Placeholder</span>
+              <span class="cert-date placeholder-text">[Month Year]</span>
+            </div>
+
+            <h3 class="placeholder-text">[Upcoming Certificate or Achievement]</h3>
+
+            <p class="cert-desc placeholder-text">
+              [Placeholder: Add hackathons, coding competitions, or verified certifications as you earn them.]
+            </p>
+
+            <div class="cert-details-box">
+              <p><strong>Details:</strong> <span class="placeholder-text">[Issuing Organization / Event Name]</span></p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Compact Resume Download Callout -->
+        <div class="resume-strip glass-card reveal">
+          <div>
+            <h3>Looking for a single-page summary?</h3>
+            <p>
+              Download my resume PDF for internship and developer role applications
+              <span class="placeholder-text">(place your file at <code>assets/Jhansi_Resume.pdf</code>)</span>.
+            </p>
+          </div>
+          <a
+            href="assets/Jhansi_Resume.pdf"
+            class="btn btn-primary resume-download-trigger"
+            download="Jhansi_Resume.pdf"
+          >
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+            </svg>
+            <span>Download Resume</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. CONTACT SECTION
+         Note: Phone number kept private by default
+    ========================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 · Get In Touch</span>
+          <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            Reach out via Email, LinkedIn, or GitHub for internships, collaborations, and opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Email, LinkedIn, GitHub, Location -->
+          <div class="contact-info reveal">
+            <div class="contact-card glass-card">
+              <h3>Connect With Me</h3>
+              <p class="contact-intro">
+                Let's connect! Use the direct buttons below to email me or visit my profiles.
+              </p>
+
+              <div class="contact-items">
+                <div class="contact-item">
+                  <span class="contact-label">Email</span>
+                  <div class="contact-value-row">
+                    <a href="mailto:jhansigurram667@gmail.com" id="emailAddress" class="contact-link">
+                      jhansigurram667@gmail.com
+                    </a>
+                    <button type="button" id="copyEmailBtn" class="copy-btn" aria-label="Copy email address">
+                      Copy
+                    </button>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/jhansi-gurram-9111923b1/"
+                    class="contact-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    linkedin.com/in/jhansi-gurram-9111923b1
+                  </a>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-label">GitHub</span>
+                  <a
+                    href="https://github.com/jhansi-AISTUDIO"
+                    class="contact-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    github.com/jhansi-AISTUDIO
+                  </a>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-text">Andhra Pradesh, India</span>
+                </div>
+              </div>
+
+              <!-- Functional Email Me, GitHub, and LinkedIn Action Buttons -->
+              <div class="contact-action-buttons">
+                <a href="mailto:jhansigurram667@gmail.com" class="btn btn-primary btn-full">
+                  <span>Email Me</span>
+                </a>
+
+                <div class="contact-social-row">
+                  <a
+                    href="https://github.com/jhansi-AISTUDIO"
+                    class="btn btn-secondary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>GitHub</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/jhansi-gurram-9111923b1/"
+                    class="btn btn-secondary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>LinkedIn</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Contact Form with JS validation -->
+          <div class="contact-form-wrap glass-card reveal" data-delay="120">
+            <h3>Send a Message</h3>
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="senderName">Your Name</label>
+                  <input
+                    type="text"
+                    id="senderName"
+                    name="name"
+                    placeholder="Recruiter / Collaborator Name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="senderEmail">Your Email</label>
+                  <input
+                    type="email"
+                    id="senderEmail"
+                    name="email"
+                    placeholder="name@company.com"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="Internship Opportunity / Collaboration"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                </svg>
+              </button>
+
+              <!-- Dynamic validation or confirmation feedback -->
+              <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-text">Jhansi<span class="brand-dot">.</span></span>
+        <p>AI &amp; ML Enthusiast | Aspiring Software Developer · Kuppam Engineering College</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#internships">Internships</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="currentYear">2026</span> Jhansi. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+  <!-- Toast notification container for copy/download feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
