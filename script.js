@@ -215,38 +215,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ------------------------------------------------------------------------
-     8. RESUME DOWNLOAD CHECK
-     Verifies whether assets/Jhansi_Resume.pdf exists before triggering download
-     so visitors never hit a dead 404 page if the placeholder PDF isn't added yet.
-  ------------------------------------------------------------------------- */
-  const resumeDownloadTriggers = document.querySelectorAll('.resume-download-trigger');
-
-  resumeDownloadTriggers.forEach((trigger) => {
-    trigger.addEventListener('click', async (event) => {
-      const resumeUrl = trigger.getAttribute('href');
-      if (!resumeUrl || window.location.protocol === 'file:') return;
-
-      event.preventDefault();
-      try {
-        const response = await fetch(resumeUrl, { method: 'HEAD' });
-        if (response.ok) {
-          const tempLink = document.createElement('a');
-          tempLink.href = resumeUrl;
-          tempLink.download = 'Jhansi_Resume.pdf';
-          document.body.appendChild(tempLink);
-          tempLink.click();
-          tempLink.remove();
-          showToast('Downloading Jhansi_Resume.pdf...');
-        } else {
-          showToast('Placeholder: Save your PDF at assets/Jhansi_Resume.pdf to enable download.');
-        }
-      } catch {
-        showToast('Placeholder: Save your PDF at assets/Jhansi_Resume.pdf to enable download.');
-      }
-    });
-  });
-
-  /* ------------------------------------------------------------------------
      9. CONTACT FORM VALIDATION & SUBMISSION FEEDBACK
      Validates fields client-side. Connect Formspree/EmailJS/backend to send live.
   ------------------------------------------------------------------------- */
@@ -330,7 +298,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Draw node
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(167, 139, 250, 0.55)';
+        ctx.fillStyle = 'rgba(4,120,87, 0.55)';
         ctx.fill();
 
         // Connect nearby nodes with a subtle lavender-purple line
@@ -346,7 +314,7 @@ document.addEventListener('DOMContentLoaded', () => {
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(other.x, other.y);
-            ctx.strokeStyle = `rgba(192, 132, 252, ${alpha})`;
+            ctx.strokeStyle = `rgba(4,120,87, ${alpha})`;
             ctx.lineWidth = 1;
             ctx.stroke();
           }
